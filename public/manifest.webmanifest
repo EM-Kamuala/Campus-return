@@ -1,0 +1,17 @@
+{
+  "name": "Campus Return Lost and Found",
+  "short_name": "Campus Return",
+  "description": "A campus-wide lost and found concept for Soshanguve South.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f8f5",
+  "theme_color": "#143b35",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
